@@ -1,5 +1,7 @@
 # hey, i'm rishii
-  
+
+**B.Tech CSE · Rust & AI agents · Servo + kornia-rs contributor**
+
 bouncing between browser internals in rust, verifiable ai agents, and duct-taping 3d web stuff together when deep learning math turns my brain into soup.
 
 [portfolio](https://rishiicreates.vercel.app) &nbsp;·&nbsp; [x / twitter](https://x.com/rishiicreates) &nbsp;·&nbsp; [linkedin](https://www.linkedin.com/in/rishiicreates) &nbsp;·&nbsp; [discord](https://discord.gg/qcQqjVNty) &nbsp;·&nbsp; [email](mailto:rishiicreates@gmail.com)
