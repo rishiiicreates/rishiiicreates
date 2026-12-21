@@ -10,8 +10,8 @@ bouncing between browser internals in rust, verifiable ai agents, and duct-tapin
 
 ### upstream open source
 
-#### [servo](https://github.com/servo/servo) (11 merged PRs)
-- **script & dom bindings** ([#50142](https://github.com/servo/servo/pull/50142), [#50115](https://github.com/servo/servo/pull/50115), [#49774](https://github.com/servo/servo/pull/49774), [#49637](https://github.com/servo/servo/pull/49637), [#49636](https://github.com/servo/servo/pull/49636), [#49490](https://github.com/servo/servo/pull/49490), [#49409](https://github.com/servo/servo/pull/49409), [#49328](https://github.com/servo/servo/pull/49328)): migrated `HTMLIFrameElement` and `GamepadHapticActuator` to `safe_borrow_mut`, wired `UrlWithBlobClaim` tracking across `favicon.rs`, `navigator.rs`, and `ServiceWorkerGlobalScope`, and threaded `JSContext` through DOM layout queries.
+#### [servo](https://github.com/servo/servo) (12 merged PRs)
+- **script & dom bindings** ([#50142](https://github.com/servo/servo/pull/50142), [#50115](https://github.com/servo/servo/pull/50115), [#49774](https://github.com/servo/servo/pull/49774), [#49637](https://github.com/servo/servo/pull/49637), [#49636](https://github.com/servo/servo/pull/49636), [#49635](https://github.com/servo/servo/pull/49635), [#49490](https://github.com/servo/servo/pull/49490), [#49409](https://github.com/servo/servo/pull/49409), [#49328](https://github.com/servo/servo/pull/49328)): migrated `HTMLIFrameElement` and `GamepadHapticActuator` to `safe_borrow_mut`, wired `UrlWithBlobClaim` tracking across `favicon.rs`, `navigator.rs`, `layout_image.rs`, and `ServiceWorkerGlobalScope`, and threaded `JSContext` through DOM layout queries.
 - **layout & webgl** ([#50290](https://github.com/servo/servo/pull/50290), [#49632](https://github.com/servo/servo/pull/49632), [#49415](https://github.com/servo/servo/pull/49415)): clamped flex gap to zero on empty flex containers and lines, handled invalid enum queries in WebGL `getParameter` texture bindings, and cleaned up deprecated numeric primitives in layout tests.
 
 #### other merged work
